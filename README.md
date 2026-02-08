@@ -14,6 +14,7 @@ A Python-based GUI application for scanning and extracting text from images or l
 
 ### System Dependencies
 You must have **Tesseract OCR** installed on your system.
+You must have **Python 11+** installed on your system
 
 **Linux (Debian/Ubuntu/Kali):**
 ```bash
